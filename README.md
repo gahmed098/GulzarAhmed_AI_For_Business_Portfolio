@@ -32,4 +32,4 @@ I used generative AI tools as a learning and productivity partner throughout the
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-[Link to Project on Google](PASTE_GOOGLE_DRIVE_LINK_HERE)<br>
+[Link to Project on Google](https://drive.google.com/drive/folders/1CZshB0TvBroWUzYgNzIun9lYOOJ16RjK?usp=share_link)<br>
